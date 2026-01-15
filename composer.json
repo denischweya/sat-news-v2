@@ -1,0 +1,40 @@
+{
+	"name": "denis/sat-news-v2",
+	"type": "wordpress-theme",
+	"description": "Sat News V2 child theme for the Genesis Framework",
+	"homepage": "https://denis.swishfolio.com/",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "StudioPress",
+			"email": "support@studiopress.com"
+		}
+	],
+	"require": {
+		"php": "^5.2 || ^7 || ^8",
+		"composer/installers": "^1"
+	},
+	"require-dev": {
+		"php": "^5.6 || ^7 || ^8",
+		"dealerdirect/phpcodesniffer-composer-installer": "^0.7.1",
+		"phpcompatibility/phpcompatibility-wp": "^2",
+		"squizlabs/php_codesniffer": "^3.3.2",
+		"wp-coding-standards/wpcs": "^1.1"
+	},
+	"config": {
+		"sort-order": true,
+		"allow-plugins": {
+			"composer/installers": true,
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"scripts": {
+		"install-codestandards": "Dealerdirect\\Composer\\Plugin\\Installers\\PHPCodeSniffer\\Plugin::run",
+		"phpcs": "phpcs",
+		"phpcbf": "phpcbf"
+	},
+	"support": {
+		"issues": "",
+		"source": ""
+	}
+}
