@@ -1,52 +1,124 @@
 # Sat News V2 Theme
 
-GitHub project link: https://github.com/studiopress/genesis-sample/.
+A custom Genesis child theme for WordPress.
 
+**Theme URI:** https://denis.swishfolio.com/
+**Author:** Denis
+**Author URI:** https://denis.swishfolio.com/
+
+## Description
+
+Sat News V2 is a child theme created for the Genesis Framework. This theme provides a modern, responsive design optimized for news and content-focused websites.
+
+## Requirements
+
+- WordPress 5.4 or higher
+- PHP 5.6 or higher
+- Genesis Framework (parent theme)
 
 ## Installation Instructions
 
-1. Upload the Sat News V2 theme folder via FTP to your wp-content/themes/ directory. (The Genesis parent theme needs to be in the wp-content/themes/ directory as well.)
-2. Go to your WordPress dashboard and select Appearance.
-3. Activate the Sat News V2 theme.
-4. Inside your WordPress dashboard, go to Genesis > Theme Settings and configure them to your liking.
+1. Upload the Genesis parent theme to your wp-content/themes/ directory.
+2. Upload the Sat News V2 theme folder to your wp-content/themes/ directory.
+3. Go to your WordPress dashboard and select Appearance > Themes.
+4. Activate the Sat News V2 theme.
+5. Inside your WordPress dashboard, go to Genesis > Theme Settings and configure them to your liking.
+
+## Features
+
+- Built on the Genesis Framework
+- Mobile responsive design
+- Accessibility ready
+- Block editor (Gutenberg) support
+- Custom color options
+- WooCommerce support
+- Translation ready
+- Footer widgets
+- Multiple layout options
 
 ## Theme Support
 
-Please visit https://my.studiopress.com/help/ for theme support.
+For theme support and documentation, please visit https://denis.swishfolio.com/
+
+## Customization
+
+### Customizer Options
+
+Navigate to Appearance > Customize to access:
+- Logo width settings
+- Link color customization
+- Accent color customization
+
+### Widget Areas
+
+This theme includes:
+- Primary Sidebar
+- Three Footer Widget Areas
+- After Entry Widget Area
 
 ## For Developers
 
-The original Genesis Sample theme (on GitHub at https://github.com/studiopress/genesis-sample/) includes tooling to check code against WordPress standards. To use it:
+This theme includes development tooling to maintain code quality and WordPress coding standards.
 
-1. Install Composer globally on your development machine. [See Composer setup steps](https://getcomposer.org/doc/00-intro.md#downloading-the-composer-executable).
-2. In the command line, change directory to the Sat News V2 folder.
-3. Type the command `composer install` to install PHP development dependencies.
-4. Type `composer phpcs` to run coding standards checks.
+### PHP Development Tools
 
-You'll see output highlighting issues with PHP files that do not conform to the theme's coding standards.
+**Requirements:**
+- [Composer](https://getcomposer.org/doc/00-intro.md#downloading-the-composer-executable) installed globally
 
-Run `composer phpcbf` if you see “phpcbf can fix the x marked sniff violations automatically” in the output of `composer phpcs`.
+**Setup:**
+1. In the command line, change directory to the sat-news-v2 folder.
+2. Run `composer install` to install PHP development dependencies.
 
-### npm scripts
+**Available Commands:**
+- `composer phpcs` - Run coding standards checks
+- `composer phpcbf` - Automatically fix coding standards violations
 
-Scripts are also provided to help with CSS linting, CSS autoprefixing, and creation of pot language files. To use them:
+### npm Scripts
 
-1. Install [Node.js](https://nodejs.org/), which also gives you the Node Package Manager (npm).
-2. In the command line, change directory to the Sat News V2 folder.
-3. Type the command `npm install` to install dependencies.
+**Requirements:**
+- [Node.js](https://nodejs.org/) and npm installed
 
-You can then type any of these commands:
+**Setup:**
+1. In the command line, change directory to the sat-news-v2 folder.
+2. Run `npm install` to install dependencies.
 
-- `npm run autoprefixer` to add and remove vendor prefixes in `style.css`.
-- `npm run makepot` to regenerate the `languages/sat-news-v2.pot` file.
-- `npm run lint:css` to generate a report of style violations for `style.css`.
-- `npm run lint:js` to generate a report of style violations for JavaScript files.
-- `npm run fix:js` to fix any JavaScript style violations that can be corrected automatically.
-- `npm run zip` to create a sat-news-v2.zip. Files in the `excludes` array in `scripts/makezip.js` are omitted.
+**Available Scripts:**
+- `npm run autoprefixer` - Add and remove vendor prefixes in CSS files
+- `npm run makepot` - Regenerate the `languages/sat-news-v2.pot` translation file
+- `npm run lint:css` - Check CSS files for style violations
+- `npm run lint:js` - Check JavaScript files for style violations
+- `npm run fix:js` - Automatically fix JavaScript style violations
+- `npm run zip` - Create a distribution-ready zip file
 
-### Packaging for distribution
+### Packaging for Distribution
 
-1. Follow the install instructions for npm scripts above.
-2. Switch to the git branch you plan to distribute.
-3. Bump version numbers manually and commit those changes.
-4. Type `npm run zip` to create `sat-news-v2.zip`. Files in the `excludes` array in `scripts/makezip.js` are omitted from the zip. `filename.md` files will be renamed to `filename.txt`.
+1. Complete the npm setup steps above.
+2. Bump version numbers in `style.css` and `package.json`.
+3. Commit your changes.
+4. Run `npm run zip` to create a distribution-ready `sat-news-v2.zip` file.
+
+## File Structure
+
+```
+sat-news-v2/
+├── config/              # Theme configuration files
+├── lib/                 # Theme functionality
+│   ├── gutenberg/       # Block editor support
+│   └── woocommerce/     # WooCommerce integration
+├── languages/           # Translation files
+├── page-templates/      # Custom page templates
+└── style.css            # Main stylesheet
+```
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for version history.
+
+## License
+
+This theme is licensed under GPL-2.0-or-later.
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+## Credits
+
+Built with the Genesis Framework by StudioPress.
